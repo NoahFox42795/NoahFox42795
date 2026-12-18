@@ -1,16 +1,33 @@
-## Hi there 👋
+# Greetings, I'm NoahFox42795 🐛
 
-<!--
-**NoahFox42795/NoahFox42795** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Product engineer. Curiosity-driven developer.
 
-Here are some ideas to get you started:
+> Yo, I'm a network engineer. Playing with embedded hardware. Building with SQL. Never far from game dev. Conversational Mandarin.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Daily drivers:** Zig, JavaScript & React, Haskell, Python & Django, C & Linux, Rust, Kotlin & Android
+
+### Beyond code
+
+- Big on notebooks
+- Will happily debate editor themes
+
+### About me
+
+- 🎯 Interested in developer tooling and CLI design
+- 🔭 Currently building a parser for an obscure format
+- 💬 Ask me about self-hosting
+
+### Spoken languages
+
+- Conversational Turkish
+
+### Things I'm into
+
+- developer tooling
+- CLI design
+
+### These days
+
+- 🔨 Building a notes app
+- 🧪 Exploring Python
+- 📍 Around Barcelona
